@@ -1,0 +1,5 @@
+/Users/girishwagh/Desktop/producer/src/main/java/com/example/producer/ProducerApplication.java
+/Users/girishwagh/Desktop/producer/src/main/java/com/example/producer/config/KafkaProducerConfig.java
+/Users/girishwagh/Desktop/producer/src/main/java/com/example/producer/controller/ChatController.java
+/Users/girishwagh/Desktop/producer/src/main/java/com/example/producer/entity/ChatMessage.java
+/Users/girishwagh/Desktop/producer/src/main/java/com/example/producer/service/ChatProducerService.java
